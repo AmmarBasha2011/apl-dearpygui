@@ -1,0 +1,18 @@
+{
+  "name": "dearpygui",
+  "version": "1.0.0",
+  "title": "مكتبة dearpygui للغة APL",
+  "description": "واجهات مباشرة سريعة. كلمات عربية للغة APL تلف حزمة dearpygui.",
+  "entry": "dearpygui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dearpygui"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dearpygui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dearpygui"
+}
